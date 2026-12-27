@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="853" viewBox="0 0 920 853" font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>单发 AP 的主路径与终止条件</title>
+<defs><marker id="a122e48" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 0,8 Z" fill="#122e48"/></marker><marker id="a00756a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 0,8 Z" fill="#00756a"/></marker><marker id="aae4419" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 0,8 Z" fill="#ae4419"/></marker><marker id="a476078" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 0,8 Z" fill="#476078"/></marker></defs>
+<rect x="0" y="0" width="920" height="853" rx="0" fill="#f7fafc" stroke="none"/>
+<rect x="0" y="0" width="920" height="75" rx="0" fill="#122e48" stroke="none"/>
+<text x="30" y="48" font-size="24" font-weight="700" fill="#70e1ce" text-anchor="start" >01</text>
+<path d="M83 20 V55" fill="none" stroke="#5b768f" stroke-width="2" />
+<text x="109" y="49" font-size="29" font-weight="700" fill="white" text-anchor="start" >一发 AP 怎样走到最后的勋带</text>
+<rect x="81" y="102" width="326" height="86" rx="8" fill="white" stroke="#c7d6de"/>
+<rect x="81" y="102" width="5" height="86" rx="2" fill="#122e48" stroke="none"/>
+<text x="100" y="135" font-size="23" font-weight="700" fill="#122e48" text-anchor="start" >沿弹道能碰到装甲吗？</text>
+<text x="100" y="167" font-size="20" font-weight="500" fill="#476078" text-anchor="start" >先入水就先扣穿深和引信时间</text>
+<path d="M407 145 H500" fill="none" stroke="#476078" stroke-width="2.5" marker-end="url(#a476078)"/>
+<text x="455" y="135" font-size="19" font-weight="600" fill="#476078" text-anchor="middle" >不能</text>
+<path d="M244 188 v40" fill="none" stroke="#122e48" stroke-width="2.5" marker-end="url(#a122e48)"/>
+<text x="258" y="216" font-size="19" font-weight="600" fill="#122e48" text-anchor="start" >能</text>
+<rect x="504" y="102" width="386" height="86" rx="8" fill="#fff0e4" stroke="#c7d6de"/>
+<rect x="504" y="102" width="5" height="86" rx="2" fill="#ae4419" stroke="none"/>
+<text x="523" y="135" font-size="23" font-weight="700" fill="#ae4419" text-anchor="start" >脱靶</text>
+<text x="523" y="167" font-size="20" font-weight="500" fill="#476078" text-anchor="start" >包括水中航程耗尽，未碰到舰体</text>
+<rect x="81" y="232" width="326" height="86" rx="8" fill="white" stroke="#c7d6de"/>
+<rect x="81" y="232" width="5" height="86" rx="2" fill="#122e48" stroke="none"/>
+<text x="100" y="265" font-size="23" font-weight="700" fill="#122e48" text-anchor="start" >这块板会反弹吗？</text>
+<text x="100" y="297" font-size="20" font-weight="500" fill="#476078" text-anchor="start" >用原始入射角，先检查碾压</text>
+<path d="M407 275 H500" fill="none" stroke="#476078" stroke-width="2.5" marker-end="url(#a476078)"/>
+<text x="455" y="265" font-size="19" font-weight="600" fill="#476078" text-anchor="middle" >反射</text>
+<path d="M244 318 v40" fill="none" stroke="#122e48" stroke-width="2.5" marker-end="url(#a122e48)"/>
+<text x="258" y="346" font-size="19" font-weight="600" fill="#122e48" text-anchor="start" >未反射</text>
+<rect x="504" y="232" width="386" height="86" rx="8" fill="#eaf2ff" stroke="#c7d6de"/>
+<rect x="504" y="232" width="5" height="86" rx="2" fill="#1c5da1" stroke="none"/>
+<text x="523" y="265" font-size="23" font-weight="700" fill="#1c5da1" text-anchor="start" >改变方向，沿反射线继续</text>
+<text x="523" y="297" font-size="20" font-weight="500" fill="#476078" text-anchor="start" >外跳后没再打进船体，通常记跳弹</text>
+<rect x="81" y="362" width="326" height="86" rx="8" fill="white" stroke="#c7d6de"/>
+<rect x="81" y="362" width="5" height="86" rx="2" fill="#122e48" stroke="none"/>
+<text x="100" y="395" font-size="23" font-weight="700" fill="#122e48" text-anchor="start" >剩余穿深够吗？</text>
+<text x="100" y="427" font-size="20" font-weight="500" fill="#476078" text-anchor="start" >比较穿深 P 和本层阻力 D</text>
+<path d="M407 405 H500" fill="none" stroke="#476078" stroke-width="2.5" marker-end="url(#a476078)"/>
+<text x="455" y="395" font-size="19" font-weight="600" fill="#476078" text-anchor="middle" >P &lt; D</text>
+<path d="M244 448 v40" fill="none" stroke="#122e48" stroke-width="2.5" marker-end="url(#a122e48)"/>
+<text x="258" y="476" font-size="19" font-weight="600" fill="#122e48" text-anchor="start" >P ≥ D</text>
+<rect x="504" y="362" width="386" height="86" rx="8" fill="#fff0e4" stroke="#c7d6de"/>
+<rect x="504" y="362" width="5" height="86" rx="2" fill="#ae4419" stroke="none"/>
+<text x="523" y="395" font-size="23" font-weight="700" fill="#ae4419" text-anchor="start" >挡停，回看已经穿过的部位</text>
+<text x="523" y="427" font-size="20" font-weight="500" fill="#476078" text-anchor="start" >首板未穿通常碎弹，舱内挡停另算</text>
+<rect x="81" y="492" width="326" height="86" rx="8" fill="white" stroke="#c7d6de"/>
+<rect x="81" y="492" width="5" height="86" rx="2" fill="#122e48" stroke="none"/>
+<text x="100" y="525" font-size="23" font-weight="700" fill="#122e48" text-anchor="start" >穿板后，更新舱室与余速</text>
+<text x="100" y="557" font-size="20" font-weight="500" fill="#476078" text-anchor="start" >扣除 D，检查本层能否启动引信</text>
+<path d="M407 535 H500" fill="none" stroke="#476078" stroke-width="2.5" marker-end="url(#a476078)"/>
+<text x="455" y="525" font-size="19" font-weight="600" fill="#476078" text-anchor="middle" >耗尽</text>
+<path d="M244 578 v40" fill="none" stroke="#122e48" stroke-width="2.5" marker-end="url(#a122e48)"/>
+<text x="258" y="606" font-size="19" font-weight="600" fill="#122e48" text-anchor="start" >继续飞</text>
+<rect x="504" y="492" width="386" height="86" rx="8" fill="#fff0e4" stroke="#c7d6de"/>
+<rect x="504" y="492" width="5" height="86" rx="2" fill="#ae4419" stroke="none"/>
+<text x="523" y="525" font-size="23" font-weight="700" fill="#ae4419" text-anchor="start" >刚好耗尽穿深或引信到时</text>
+<text x="523" y="557" font-size="20" font-weight="500" fill="#476078" text-anchor="start" >按此刻所在的部位结算</text>
+<rect x="81" y="622" width="326" height="86" rx="8" fill="white" stroke="#c7d6de"/>
+<rect x="81" y="622" width="5" height="86" rx="2" fill="#122e48" stroke="none"/>
+<text x="100" y="655" font-size="23" font-weight="700" fill="#122e48" text-anchor="start" >下一块板和引信，谁先到？</text>
+<text x="100" y="687" font-size="20" font-weight="500" fill="#476078" text-anchor="start" >引信还没启动就不计时</text>
+<path d="M407 665 H500" fill="none" stroke="#476078" stroke-width="2.5" marker-end="url(#a476078)"/>
+<text x="455" y="653" font-size="19" font-weight="600" fill="#476078" text-anchor="middle" >先炸</text>
+<rect x="504" y="622" width="386" height="86" rx="8" fill="#e6f5f2" stroke="#c7d6de"/>
+<rect x="504" y="622" width="5" height="86" rx="2" fill="#00756a" stroke="none"/>
+<text x="523" y="655" font-size="23" font-weight="700" fill="#00756a" text-anchor="start" >看炸点落在哪个舱室</text>
+<text x="523" y="687" font-size="20" font-weight="500" fill="#476078" text-anchor="start" >普通舱多为普穿，核心内多为核心</text>
+<path d="M81 665 H38 V275 H62" fill="none" stroke="#00756a" stroke-width="3" />
+<path d="M60 275 H78" fill="none" stroke="#00756a" stroke-width="3" marker-end="url(#a00756a)"/>
+<rect x="16" y="399" width="44" height="132" rx="0" fill="#f7fafc" stroke="none"/>
+<text x="38" y="437" font-size="22" font-weight="700" fill="#00756a" text-anchor="middle" >先</text>
+<text x="38" y="471" font-size="22" font-weight="700" fill="#00756a" text-anchor="middle" >碰</text>
+<text x="38" y="505" font-size="22" font-weight="700" fill="#00756a" text-anchor="middle" >板</text>
+<rect x="30" y="738" width="860" height="87" rx="8" fill="#122e48" stroke="none"/>
+<text x="52" y="772" font-size="23" font-weight="700" fill="white" text-anchor="start" >飞出后再无装甲时，仍要看引信到时的位置。</text>
+<text x="52" y="805" font-size="21" font-weight="500" fill="#d4e4ed" text-anchor="start" >已穿出有效舱室通常记过穿。若只穿过防雷结构，则可能没有舰体伤害。</text>
+</svg>

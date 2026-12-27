@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="401" viewBox="0 0 920 401" font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>第 609 号弹的时间与路程</title>
+<defs><marker id="a122e48" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 0,8 Z" fill="#122e48"/></marker><marker id="a00756a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 0,8 Z" fill="#00756a"/></marker><marker id="aae4419" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 0,8 Z" fill="#ae4419"/></marker><marker id="a476078" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 0,8 Z" fill="#476078"/></marker></defs>
+<rect x="0" y="0" width="920" height="401" rx="0" fill="#f7fafc" stroke="none"/>
+<rect x="0" y="0" width="920" height="75" rx="0" fill="#122e48" stroke="none"/>
+<text x="30" y="48" font-size="24" font-weight="700" fill="#70e1ce" text-anchor="start" >03</text>
+<path d="M83 20 V55" fill="none" stroke="#5b768f" stroke-width="2" />
+<text x="109" y="49" font-size="29" font-weight="700" fill="white" text-anchor="start" >塞勒姆命中吉野，33 毫秒内经过三块板</text>
+<text x="34" y="113" font-size="20" font-weight="500" fill="#476078" text-anchor="start" >沿弹路展开，横轴为引信已走的时间</text>
+<path d="M77 169 V247" fill="none" stroke="#c7d6de" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="85" y="155" font-size="22" font-weight="700" fill="#122e48" text-anchor="middle" >穿 30 mm</text>
+<text x="85" y="309" font-size="22" font-weight="700" fill="#122e48" text-anchor="middle" >0 ms</text>
+<text x="85" y="343" font-size="20" font-weight="500" fill="#476078" text-anchor="middle" >启动</text>
+<path d="M302.120297 169 V247" fill="none" stroke="#c7d6de" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="292.120297" y="155" font-size="22" font-weight="700" fill="#122e48" text-anchor="middle" >跳 125 mm</text>
+<text x="292.120297" y="309" font-size="22" font-weight="700" fill="#122e48" text-anchor="middle" >9.79 ms</text>
+<text x="292.120297" y="343" font-size="20" font-weight="500" fill="#476078" text-anchor="middle" >余 23.21 ms</text>
+<path d="M465.098343 169 V247" fill="none" stroke="#c7d6de" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="480.098343" y="155" font-size="22" font-weight="700" fill="#122e48" text-anchor="middle" >穿 25 mm</text>
+<text x="480.098343" y="309" font-size="22" font-weight="700" fill="#122e48" text-anchor="middle" >16.87 ms</text>
+<text x="480.098343" y="343" font-size="20" font-weight="500" fill="#476078" text-anchor="middle" >余 16.13 ms</text>
+<path d="M836 169 V247" fill="none" stroke="#c7d6de" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="822" y="155" font-size="22" font-weight="700" fill="#122e48" text-anchor="middle" >舱内起爆</text>
+<text x="822" y="309" font-size="22" font-weight="700" fill="#122e48" text-anchor="middle" >33 ms</text>
+<text x="822" y="343" font-size="20" font-weight="500" fill="#476078" text-anchor="middle" >普穿</text>
+<rect x="77" y="199" width="225.120297" height="41" rx="0" fill="#00756a" stroke="none"/>
+<text x="186.5601485" y="227" font-size="21" font-weight="700" fill="white" text-anchor="middle" >4.18 m</text>
+<rect x="302.120297" y="199" width="162.978046" height="41" rx="0" fill="#00756a" stroke="none"/>
+<text x="385.60931999999997" y="227" font-size="21" font-weight="700" fill="white" text-anchor="middle" >3.03 m</text>
+<rect x="465.098343" y="199" width="370.901657" height="41" rx="0" fill="#1c5da1" stroke="none"/>
+<text x="650.5491714999999" y="227" font-size="21" font-weight="700" fill="white" text-anchor="middle" >5.06 m</text>
+<text x="271.0491715" y="269" font-size="20" font-weight="700" fill="#00756a" text-anchor="middle" >427.28 m/s</text>
+<text x="650.5491715" y="269" font-size="20" font-weight="700" fill="#1c5da1" text-anchor="middle" >313.63 m/s</text>
+<path d="M77 190 V246" fill="none" stroke="#122e48" stroke-width="3" />
+<circle cx="77" cy="187" r="6" fill="#122e48" stroke="none" stroke-width="2"/>
+<path d="M302.120297 190 V246" fill="none" stroke="#122e48" stroke-width="3" />
+<circle cx="302.120297" cy="187" r="6" fill="#ae4419" stroke="none" stroke-width="2"/>
+<path d="M465.098343 190 V246" fill="none" stroke="#122e48" stroke-width="3" />
+<circle cx="465.098343" cy="187" r="6" fill="#122e48" stroke="none" stroke-width="2"/>
+<path d="M836 190 V246" fill="none" stroke="#122e48" stroke-width="3" />
+<circle cx="836" cy="187" r="6" fill="#122e48" stroke="none" stroke-width="2"/>
+<text x="460" y="383" font-size="20" font-weight="600" fill="#122e48" text-anchor="middle" >斜板反射只改变方向。后续穿板才再次减速，引信始终连续计时。</text>
+</svg>
