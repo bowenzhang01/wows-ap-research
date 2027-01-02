@@ -1,5 +1,7 @@
 # 《战舰世界》AP 穿甲机制研究
 
+[English report · Equations, replay comparisons and replication code](README.en.md)
+
 **同一轮齐射，为什么一发普穿，一发碎弹？**
 
 拉图什·特雷维尔在约 9.94 公里外向肥前打出一轮 305 毫米穿甲弹（AP）。回放里，同一时刻记了 8 发命中，4 发普穿、2 发过穿、2 发碎弹。把其中两发单独拿出来看。
